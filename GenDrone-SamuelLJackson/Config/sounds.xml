@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configs>
+    <append xpath="/Sounds">
+        <SoundDataNode name="gdvoice_slj_drone_command">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?DontPutMe" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ThatsAllYouHadToSay" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_empty">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?CallAnAmbulance" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_enemy_sense">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ComeAfterYou" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ImOnTheMFer" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?YourAssAintTalking" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_enemy_engauge">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ComeAfterYou" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ImOnTheMFer" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?YourAssAintTalking" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_greeting">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?OutMyFace" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?EnglishDoYouSpeak" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_heal">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?FeltTheTouchOfGod" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?GourmetShit" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?HangInThereBaby" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?Miracle" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_other">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?WhatsTheMatter" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_shutdown">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?IWillNeverForgive" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?CallAnAmbulance" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?StillAlive" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_take">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?DontPutMeInThisPosition" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?HeyBoner" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_takefail">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?GrossError" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?KnockThatShitOff" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?WhatsTheMatter" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_wakeup">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?DoesHeLookLike" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ThisIsMe" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_attack">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ComeAfterYou" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ImOnTheMFer" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?YourAssAintTalking" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+        <SoundDataNode name="gdvoice_slj_drone_attack_stun">
+            <AudioSource name="@:Sounds/Prefabs/AudioSource_VO_Drone.prefab" />
+            <Noise ID="1" noise="7" time="3" muffled_when_crouched="0.5" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ComeAfterYou" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?ImOnTheMFer" />
+            <AudioClip ClipName="#@modfolder:Resources/SLJSounds.unity3d?YourAssAintTalking" />
+            <LocalCrouchVolumeScale value="1.0" />
+            <CrouchNoiseScale value="0.5" />
+            <NoiseScale value="1" />
+            <MaxVoices value="10" />
+            <MaxRepeatRate value="1.111" />
+        </SoundDataNode>
+    </append>
+</configs>

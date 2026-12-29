@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<configs>
+    <conditional>
+        <if cond="xpath('/traders/trader_item_groups/trader_item_group[@name=&quot;groupGenDroneDiscs&quot;]') = null">
+            <append xpath="/traders/trader_item_groups">
+                <trader_item_group name="groupGenDroneDiscs" count="1" />
+            </append>
+        </if>
+    </conditional>
+    <append xpath="/traders/trader_item_groups/trader_item_group[@name=&quot;groupGenDroneDiscs&quot;]">
+        <item name="modDronePersonalitySlj" count="1" prob="1" />
+    </append>
+</configs>
